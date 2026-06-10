@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentX — Build Smarter AI Agents</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       STICKY NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-hexagon-nodes"></i></span>
+        Agent<span class="logo-accent">X</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#cta">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Sign In</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- Animated neural mesh canvas -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- Ambient gradient orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Now in Public Beta &mdash; Free to Try
+      </div>
+
+      <h1 class="hero-headline">
+        Build Smarter<br />
+        <span class="gradient-text">AI Agents</span><br />
+        with AgentX
+      </h1>
+
+      <p class="hero-sub">
+        Automate complex workflows, surface actionable insights, and deploy
+        intelligent agents that work 24/7 — no code required. The AI operating
+        system built for modern teams.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-rocket"></i> Start Free Trial
+        </a>
+        <a href="#" class="btn btn-outline btn-lg">
+          <i class="fa-regular fa-calendar"></i> Book a Demo
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="12000">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Teams</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Uptime SLA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span><span class="stat-unit">x</span>
+          <span class="stat-label">Faster Workflows</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating hero card -->
+    <div class="hero-visual">
+      <div class="agent-card glass">
+        <div class="agent-card-header">
+          <div class="agent-avatar"><i class="fa-solid fa-robot"></i></div>
+          <div>
+            <div class="agent-name">AgentX Assistant</div>
+            <div class="agent-status"><span class="pulse-dot"></span> Active</div>
+          </div>
+          <div class="agent-badge-chip">AI</div>
+        </div>
+        <div class="agent-messages">
+          <div class="msg msg-agent">
+            <span>Workflow automation complete. 127 tasks processed.</span>
+          </div>
+          <div class="msg msg-agent">
+            <span>Detected 3 anomalies in Q4 data — generating report.</span>
+          </div>
+          <div class="msg msg-user">
+            <span>Schedule standup summary for the team.</span>
+          </div>
+          <div class="msg msg-agent typing">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+        </div>
+        <div class="agent-input-bar">
+          <input type="text" placeholder="Ask your agent anything…" readonly />
+          <button><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+
+      <div class="floating-badge badge-top glass">
+        <i class="fa-solid fa-bolt"></i> 3x faster
+      </div>
+      <div class="floating-badge badge-bottom glass">
+        <i class="fa-solid fa-shield-halved"></i> SOC 2 Certified
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted-by logos strip -->
+  <div class="trusted-strip">
+    <p class="trusted-label">Trusted by teams at</p>
+    <div class="logo-track">
+      <div class="logo-ticker">
+        <span>Stripe</span><span>Notion</span><span>Vercel</span>
+        <span>Linear</span><span>Figma</span><span>Loom</span>
+        <span>Stripe</span><span>Notion</span><span>Vercel</span>
+        <span>Linear</span><span>Figma</span><span>Loom</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FEATURES SECTION
+  ============================================================ -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Capabilities</span>
+        <h2 class="section-title">Everything your team needs<br /><span class="gradient-text">to move at AI speed</span></h2>
+        <p class="section-sub">Six powerful pillars that transform how your organization thinks, decides, and executes.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <!-- Card 1 -->
+        <div class="feature-card glass" data-delay="0">
+          <div class="feature-icon-wrap icon-blue">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3>AI Automation</h3>
+          <p>Delegate repetitive tasks to intelligent agents that learn your preferences and operate autonomously around the clock.</p>
+          <div class="feature-tag">Core Engine</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card glass featured-card" data-delay="80">
+          <div class="feature-icon-wrap icon-cyan">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Smart Insights</h3>
+          <p>Surface patterns buried deep in your data. AgentX synthesizes signals across every source to surface what matters.</p>
+          <div class="feature-tag">Analytics</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card glass" data-delay="160">
+          <div class="feature-icon-wrap icon-purple">
+            <i class="fa-solid fa-people-group"></i>
+          </div>
+          <h3>Team Collaboration</h3>
+          <p>Shared workspaces, agent handoffs, and real-time co-piloting — your whole team working alongside AI in one place.</p>
+          <div class="feature-tag">Teamwork</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card glass" data-delay="240">
+          <div class="feature-icon-wrap icon-blue">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3>Secure Platform</h3>
+          <p>SOC 2 Type II certified, end-to-end encryption, and granular permission controls keep your data safe — always.</p>
+          <div class="feature-tag">Security</div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="feature-card glass" data-delay="320">
+          <div class="feature-icon-wrap icon-cyan">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h3>Custom Workflows</h3>
+          <p>Design multi-step agent pipelines with a visual builder. Connect your stack via 200+ native integrations or open API.</p>
+          <div class="feature-tag">Builder</div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card glass" data-delay="400">
+          <div class="feature-icon-wrap icon-purple">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <h3>Real-Time Assistance</h3>
+          <p>An always-on AI co-pilot in every view — answering questions, drafting responses, and flagging what needs attention.</p>
+          <div class="feature-tag">Co-pilot</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRICING SECTION
+  ============================================================ -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Simple, transparent<br /><span class="gradient-text">pricing for every team</span></h2>
+        <p class="section-sub">No hidden fees. No surprise bills. Cancel anytime.</p>
+      </div>
+
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billingToggle" />
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label" id="annualLabel">Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="price-card glass">
+          <div class="price-tier">Starter</div>
+          <div class="price-amount">
+            <span class="currency">$</span><span class="price-num" data-monthly="0" data-annual="0">0</span>
+            <span class="price-freq">/month</span>
+          </div>
+          <p class="price-desc">Perfect for solo builders and small experiments.</p>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> 3 AI Agents</li>
+            <li><i class="fa-solid fa-check"></i> 500 tasks / month</li>
+            <li><i class="fa-solid fa-check"></i> Basic integrations</li>
+            <li><i class="fa-solid fa-check"></i> Community support</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Custom workflows</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Team collaboration</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-full">Get Started Free</a>
+        </div>
+
+        <!-- Pro — Highlighted -->
+        <div class="price-card glass price-card-pro">
+          <div class="price-badge-popular">Most Popular</div>
+          <div class="price-tier">Pro</div>
+          <div class="price-amount">
+            <span class="currency">$</span><span class="price-num" data-monthly="19" data-annual="15">19</span>
+            <span class="price-freq">/month</span>
+          </div>
+          <p class="price-desc">For growing teams that need serious AI horsepower.</p>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited AI Agents</li>
+            <li><i class="fa-solid fa-check"></i> 50,000 tasks / month</li>
+            <li><i class="fa-solid fa-check"></i> 200+ integrations</li>
+            <li><i class="fa-solid fa-check"></i> Priority support</li>
+            <li><i class="fa-solid fa-check"></i> Custom workflows</li>
+            <li><i class="fa-solid fa-check"></i> Team collaboration</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full">Start Pro Trial</a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="price-card glass">
+          <div class="price-tier">Enterprise</div>
+          <div class="price-amount">
+            <span class="price-num-custom">Custom</span>
+          </div>
+          <p class="price-desc">Tailored plans for large organizations with complex needs.</p>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Pro</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited tasks</li>
+            <li><i class="fa-solid fa-check"></i> SSO &amp; SAML</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated success manager</li>
+            <li><i class="fa-solid fa-check"></i> Custom SLA</li>
+            <li><i class="fa-solid fa-check"></i> On-premise option</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-full">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS SECTION
+  ============================================================ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Social Proof</span>
+        <h2 class="section-title">Loved by builders<br /><span class="gradient-text">across every industry</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card glass">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <blockquote>
+            "AgentX cut our ops overhead by 60% in the first month. The agents just handle it — invoicing, follow-ups, scheduling — without us even thinking about it."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av-1">SK</div>
+            <div>
+              <div class="author-name">Sarah Kim</div>
+              <div class="author-role">Head of Operations, Helix AI</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass testimonial-featured">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <blockquote>
+            "I've tried every AI tool out there. AgentX is the first one that actually feels like a teammate — it understands context, takes initiative, and never gets in the way."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av-2">MR</div>
+            <div>
+              <div class="author-name">Marcus Rodriguez</div>
+              <div class="author-role">CTO, Nexus Ventures</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <blockquote>
+            "We onboarded our 50-person team in a single afternoon. The custom workflow builder is insanely intuitive — no engineering help needed at all."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av-3">AL</div>
+            <div>
+              <div class="author-name">Aisha Langford</div>
+              <div class="author-role">Product Lead, Orbit Systems</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="section cta-section" id="cta">
+    <div class="container">
+      <div class="cta-box glass">
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+
+        <div class="cta-icon"><i class="fa-solid fa-hexagon-nodes"></i></div>
+        <h2 class="cta-title">Your team's AI era<br /><span class="gradient-text">starts today.</span></h2>
+        <p class="cta-sub">Join 12,000+ teams already running on AgentX. Set up your first agent in under 5 minutes — no credit card required.</p>
+
+        <div class="cta-actions">
+          <a href="#" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-rocket"></i> Start Free Trial
+          </a>
+          <a href="#" class="btn btn-ghost btn-lg">
+            <i class="fa-regular fa-calendar"></i> Book a Demo
+          </a>
+        </div>
+
+        <div class="cta-footnote">
+          <span><i class="fa-solid fa-check-circle"></i> No credit card</span>
+          <span><i class="fa-solid fa-check-circle"></i> 14-day free trial</span>
+          <span><i class="fa-solid fa-check-circle"></i> Cancel anytime</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon"><i class="fa-solid fa-hexagon-nodes"></i></span>
+            Agent<span class="logo-accent">X</span>
+          </a>
+          <p class="footer-brand-desc">The AI operating system built for modern teams. Automate, collaborate, and scale intelligently.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 AgentX, Inc. All rights reserved.</p>
+        <p class="footer-made">Built with <i class="fa-solid fa-heart" style="color:#7c3aed"></i> for the AI-first era.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
